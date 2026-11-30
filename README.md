@@ -21,7 +21,11 @@ I'm from Germany and build the things I want to use myself: Minecraft mods and m
   <a href="https://github.com/realBritakee/Create-Lost-Cities-Subways"><img src="assets/lost-cities-subways.svg" width="49%" alt="Lost Cities Subways" /></a>
 </div>
 
-More on **[CurseForge](https://www.curseforge.com/members/britakee/projects)** and **[Modrinth](https://modrinth.com/user/britakee)**. Come say hi on **[Discord](https://discord.gg/AsyAFmFYmS)**.
+<div align="center">
+  <a href="https://www.curseforge.com/members/britakee/projects"><img src="https://img.shields.io/badge/CURSEFORGE-PROJECTS-ff6400?labelColor=2d2d2d&logo=curseforge&logoColor=white&style=flat-square" alt="CurseForge projects" /></a>
+  <a href="https://modrinth.com/user/britakee"><img src="https://img.shields.io/badge/MODRINTH-PROJECTS-ff6400?labelColor=2d2d2d&logo=modrinth&logoColor=white&style=flat-square" alt="Modrinth projects" /></a>
+  <a href="https://discord.gg/AsyAFmFYmS"><img src="https://img.shields.io/badge/DISCORD-SERVER-ff6400?labelColor=2d2d2d&logo=discord&logoColor=white&style=flat-square" alt="Discord server" /></a>
+</div>
 
 ### GitHub statistics
 <div align="center">
