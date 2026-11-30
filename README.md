@@ -18,7 +18,7 @@ I'm from Germany and build the things I want to use myself: Minecraft mods and m
   <a href="https://github.com/realBritakee/photon-reimagined"><img src="assets/photon-reimagined.svg" width="49%" alt="Photon Reimagined" /></a>
   <a href="https://github.com/realBritakee/fallout-gunpack"><img src="assets/fallout-gunpack.svg" width="49%" alt="Fallout Gunpack" /></a>
   <a href="https://github.com/realBritakee/voxy-neoforge"><img src="assets/voxy-neoforge.svg" width="49%" alt="Voxy NeoForge" /></a>
-  <a href="https://github.com/realBritakee/voxy_worldgen_v2"><img src="assets/voxy_worldgen_v2.svg" width="49%" alt="Voxy World Gen V2" /></a>
+  <a href="https://github.com/realBritakee/Create-Lost-Cities-Subways"><img src="assets/lost-cities-subways.svg" width="49%" alt="Lost Cities Subways" /></a>
 </div>
 
 More on **[CurseForge](https://www.curseforge.com/members/britakee/projects)** and **[Modrinth](https://modrinth.com/user/britakee)**. Come say hi on **[Discord](https://discord.gg/AsyAFmFYmS)**.
