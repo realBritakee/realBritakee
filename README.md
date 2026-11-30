@@ -31,6 +31,6 @@ More on **[CurseForge](https://www.curseforge.com/members/britakee/projects)** a
 
 ### GitHub statistics
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=realBritakee&show_icons=true&hide_border=false&bg_color=131315&title_color=ff6400&icon_color=ff6400&text_color=f2f2f3&border_color=29292e&border_radius=12&disable_animations=true" alt="Britakee's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=realBritakee&layout=compact&hide_border=false&bg_color=131315&title_color=ff6400&icon_color=ff6400&text_color=f2f2f3&border_color=29292e&border_radius=12&disable_animations=true" alt="Top languages" />
+  <img src="assets/stats.svg" width="49%" alt="GitHub statistics" />
+  <img src="assets/languages.svg" width="49%" alt="Most used languages" />
 </div>
