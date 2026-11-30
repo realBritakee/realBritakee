@@ -13,12 +13,13 @@ I'm from Germany and build the things I want to use myself: Minecraft mods and m
   <img src="assets/brita-progression.svg" width="49%" alt="Brita Progression" />
 </div>
 
-### Earlier projects
-| Project | Description |
-|---------|-------------|
-| **[Create: Lost Cities Subways](https://www.curseforge.com/minecraft/mc-mods/create-lost-cities-subways)** | Replaces the Lost Cities railways with Create track subway tunnels. |
-| **[Voxy NeoForge](https://github.com/realBritakee/voxy-neoforge)** | Level-of-detail rendering mod, ported to NeoForge 1.21.1. |
-| **[Hytale Template Plugin](https://github.com/realBritakee/hytale-template-plugin)** | A starting template for Hytale plugins. |
+### Favorite projects
+<div align="center">
+  <a href="https://github.com/realBritakee/photon-reimagined"><img src="assets/photon-reimagined.svg" width="49%" alt="Photon Reimagined" /></a>
+  <a href="https://github.com/realBritakee/fallout-gunpack"><img src="assets/fallout-gunpack.svg" width="49%" alt="Fallout Gunpack" /></a>
+  <a href="https://github.com/realBritakee/voxy-neoforge"><img src="assets/voxy-neoforge.svg" width="49%" alt="Voxy NeoForge" /></a>
+  <a href="https://github.com/realBritakee/voxy_worldgen_v2"><img src="assets/voxy_worldgen_v2.svg" width="49%" alt="Voxy World Gen V2" /></a>
+</div>
 
 More on **[CurseForge](https://www.curseforge.com/members/britakee/projects)** and **[Modrinth](https://modrinth.com/user/britakee)**. Come say hi on **[Discord](https://discord.gg/AsyAFmFYmS)**.
 
