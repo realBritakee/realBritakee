@@ -11,12 +11,12 @@ I'm from Germany and build the things I want to use myself: Minecraft mods and m
   <a href="https://github.com/realBritakee/Brita-Host-Releases/releases/latest"><img src="assets/brita-host.svg" width="49%" alt="Brita Host" /></a>
   <a href="https://realbritakee.github.io/brita-docs/"><img src="assets/brita-essentials.svg" width="49%" alt="Brita Essentials" /></a>
   <a href="https://realbritakee.github.io/brita-docs/"><img src="assets/brita-progression.svg" width="49%" alt="Brita Progression" /></a>
-  <a href="https://realbritakee.github.io/brita-docs/fallout-gunpack"><img src="assets/fallout-gunpack.svg" width="49%" alt="Fallout Gunpack" /></a>
 </div>
 
 ### Favorite projects
 <div align="center">
   <a href="https://github.com/realBritakee/photon-reimagined"><img src="assets/photon-reimagined.svg" width="49%" alt="Photon Reimagined" /></a>
+  <a href="https://realbritakee.github.io/brita-docs/fallout-gunpack"><img src="assets/fallout-gunpack.svg" width="49%" alt="Fallout Gunpack" /></a>
   <a href="https://github.com/realBritakee/voxy-neoforge"><img src="assets/voxy-neoforge.svg" width="49%" alt="Voxy NeoForge" /></a>
   <a href="https://www.curseforge.com/minecraft/mc-mods/create-lost-cities-subways"><img src="assets/lost-cities-subways.svg" width="49%" alt="Lost Cities Subways" /></a>
 </div>
