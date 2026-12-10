@@ -7,6 +7,7 @@ I'm from Germany and build the things I want to use myself: Minecraft mods and m
 
 ### Currently working on
 <div align="center">
+  <a href="https://realbritakee.github.io/Kira-Launcher/"><img src="assets/kira-launcher.svg" width="49%" alt="Kira Launcher" /></a>
   <a href="https://github.com/realBritakee/brita-music/releases/latest"><img src="assets/brita-music.svg" width="49%" alt="Brita Music" /></a>
   <a href="https://github.com/realBritakee/Brita-Host-Releases/releases/latest"><img src="assets/brita-host.svg" width="49%" alt="Brita Host" /></a>
   <a href="https://realbritakee.github.io/brita-docs/"><img src="assets/brita-essentials.svg" width="49%" alt="Brita Essentials" /></a>
