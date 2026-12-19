@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Britakee, Minecraft mods and desktop apps" />
+  <img src="assets/banner.jpg" width="100%" alt="Kira Games by Britakee" />
 </div>
 
 ### About me
