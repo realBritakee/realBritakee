@@ -10,7 +10,8 @@ import urllib.request
 USER = "realBritakee"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "assets"
-ORANGE, CARD, LINE, TEXT, MUTED = "#ff6400", "#131315", "#29292e", "#f2f2f3", "#a1a1aa"
+# Kira Games tokens (kira-games/Design.md), the same as cards.py.
+ORANGE, CARD, LINE, TEXT, MUTED = "#ffa400", "#1d1e22", "#303136", "#ffffff", "#9a9ba1"
 QUERY = """query($login: String!) { user(login: $login) {
   followers { totalCount }
   contributionsCollection { totalCommitContributions contributionCalendar { totalContributions } }
@@ -73,7 +74,7 @@ def text(x, y, value, size, color, weight=400, anchor="start"):
 def frame(title, body, style):
     return ('<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" '
             f'role="img" aria-label="{title}">{style}'
-            f'<rect x=".5" y=".5" width="439" height="219" rx="12" fill="{CARD}" stroke="{LINE}"/>'
+            f'<rect x=".5" y=".5" width="439" height="219" rx="8" fill="{CARD}" stroke="{LINE}"/>'
             f'{text(20, 38, title, 19, ORANGE, 700)}{body}</svg>')
 
 
