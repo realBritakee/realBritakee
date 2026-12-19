@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.jpg" width="100%" alt="Kira Games by Britakee" />
+  <img src="assets/banner.jpg" width="100%" alt="Britakee" />
 </div>
 
 ### About me
