@@ -12,7 +12,7 @@ ASSETS = ROOT / "assets"
 FONT = pathlib.Path(__file__).resolve().parent / "fonts" / "saira.woff2"
 
 # Kira Games tokens (kira-games/Design.md).
-ACCENT, BG, PANEL, LINE, TEXT, MUTED = "#ffa400", "#16171a", "#1d1e22", "#303136", "#ffffff", "#9a9ba1"
+ACCENT, BG, PANEL, LINE, TEXT, MUTED = "#ff9500", "#16171a", "#1d1e22", "#303136", "#ffffff", "#9a9ba1"
 STATUS = {
     "IN PROGRESS": "#f2b233",
     "WORKING": "#3ccf6e",

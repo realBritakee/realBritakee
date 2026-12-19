@@ -11,7 +11,7 @@ USER = "realBritakee"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "assets"
 # Kira Games tokens (kira-games/Design.md), the same as cards.py.
-ORANGE, CARD, LINE, TEXT, MUTED = "#ffa400", "#1d1e22", "#303136", "#ffffff", "#9a9ba1"
+ORANGE, CARD, LINE, TEXT, MUTED = "#ff9500", "#1d1e22", "#303136", "#ffffff", "#9a9ba1"
 QUERY = """query($login: String!) { user(login: $login) {
   followers { totalCount }
   contributionsCollection { totalCommitContributions contributionCalendar { totalContributions } }
